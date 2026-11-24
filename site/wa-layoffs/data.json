@@ -2,9 +2,19 @@
  "source": "Washington State Employment Security Department, WARN notices",
  "source_url": "https://esd.wa.gov/employer-requirements/layoffs-and-employee-notifications/worker-adjustment-and-retraining-notification-warn-layoff-and-closure-database",
  "data_url": "https://fortress.wa.gov/esd/file/WARN/",
- "fetched_at": "2026-11-16",
+ "fetched_at": "2026-11-24",
  "years": 5,
  "notices": [
+  {
+   "company": "WHC Payroll Company, dba The Westin Seattle",
+   "location": "Seattle",
+   "start": "2027-01-26",
+   "workers": 423,
+   "kind": "Layoff",
+   "duration": "Permanent",
+   "received": "2026-11-18",
+   "pdf": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=6ebc5e39-9d89-48e9-8884-d617a2041cbe.pdf&download=1"
+  },
   {
    "company": "Seattle Marriott Redmond",
    "location": "Redmond",
@@ -904,6 +914,16 @@
    "duration": "Permanent",
    "received": "2026-05-21",
    "pdf": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=24bc52da-adc2-4cf1-a88b-3bedc3b911ca.pdf&download=1"
+  },
+  {
+   "company": "Genie Industries, Inc. / Terex USA, LLC",
+   "location": "North Bend",
+   "start": "2026-07-20",
+   "workers": 117,
+   "kind": "Closure",
+   "duration": "Permanent",
+   "received": "2026-05-21",
+   "pdf": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=02e91578-8e2d-40cd-980c-e84ca0370088.pdf&download=1"
   },
   {
    "company": "Flagship Facilities Services, LLC",
