@@ -2,9 +2,49 @@
  "source": "Washington State Employment Security Department, WARN notices",
  "source_url": "https://esd.wa.gov/employer-requirements/layoffs-and-employee-notifications/worker-adjustment-and-retraining-notification-warn-layoff-and-closure-database",
  "data_url": "https://fortress.wa.gov/esd/file/WARN/",
- "fetched_at": "2026-12-01",
+ "fetched_at": "2026-12-08",
  "years": 5,
  "notices": [
+  {
+   "company": "Kontoor Brands_Helly Hansen (U.S.) Inc",
+   "location": "Sumner",
+   "start": "2027-03-01",
+   "workers": 61,
+   "kind": "Closure",
+   "duration": "Permanent",
+   "received": "2026-12-07",
+   "pdf": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=ce245d48-9e22-491a-915b-b311f10e1551.pdf&download=1"
+  },
+  {
+   "company": "Catalight Foundation",
+   "location": "Teleworking in State",
+   "start": "2026-12-04",
+   "workers": 3,
+   "kind": "Layoff",
+   "duration": "Permanent",
+   "received": "2026-12-06",
+   "pdf": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=44db9d60-f575-403b-a4dd-4bf9bdce0b54.pdf&download=1"
+  },
+  {
+   "company": "SSP America",
+   "location": "Seattle",
+   "start": "2027-01-31",
+   "workers": 70,
+   "kind": "Layoff",
+   "duration": "Temporary",
+   "received": "2026-12-02",
+   "pdf": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=0b03d01c-02cc-4214-967f-0c3129cd4eaa.pdf&download=1"
+  },
+  {
+   "company": "Milgard Windows and Doors",
+   "location": "Fife",
+   "start": "2027-02-12",
+   "workers": 131,
+   "kind": "Layoff",
+   "duration": "Permanent",
+   "received": "2026-12-02",
+   "pdf": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=66f82c1c-c22a-4c13-80ce-21aac720d4b9.pdf&download=1"
+  },
   {
    "company": "Fred Meyer",
    "location": "Tacoma",
