@@ -2,9 +2,29 @@
  "source": "Washington State Employment Security Department, WARN notices",
  "source_url": "https://esd.wa.gov/employer-requirements/layoffs-and-employee-notifications/worker-adjustment-and-retraining-notification-warn-layoff-and-closure-database",
  "data_url": "https://fortress.wa.gov/esd/file/WARN/",
- "fetched_at": "2026-12-15",
+ "fetched_at": "2026-12-21",
  "years": 5,
  "notices": [
+  {
+   "company": "Valley Manufactured Housing",
+   "location": "Sunnyside",
+   "start": "2026-12-18",
+   "workers": 79,
+   "kind": "Layoff",
+   "duration": "Temporary",
+   "received": "2026-12-18",
+   "pdf": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=a35ad96e-1807-4808-9bdb-da91e3358125.pdf&download=1"
+  },
+  {
+   "company": "James King Roofing LLC",
+   "location": "Fife",
+   "start": "2026-12-18",
+   "workers": 108,
+   "kind": "Closure",
+   "duration": "Permanent",
+   "received": "2026-12-18",
+   "pdf": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=74ead6f3-d21b-46b3-954d-8ffb5e836ad5.pdf&download=1"
+  },
   {
    "company": "Boeing",
    "location": "Puget Sound",
@@ -4433,16 +4453,6 @@
    "kind": "Layoff",
    "duration": "Temporary",
    "received": "2022-01-06",
-   "pdf": ""
-  },
-  {
-   "company": "Monitronics International, Inc. d/b/a Brinks Home",
-   "location": "Seattle, Tacoma, Snoqualmie, Spokane",
-   "start": "2021-12-17",
-   "workers": 4,
-   "kind": "Layoff",
-   "duration": "Permanent",
-   "received": "2021-12-16",
    "pdf": ""
   },
   {

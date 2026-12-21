@@ -1,7 +1,7 @@
 {
  "source": "World Bank, World Development Indicators",
  "source_url": "https://data.worldbank.org/indicator/PA.NUS.PRVT.PP",
- "wb_last_updated": "2026-11-11",
+ "wb_last_updated": "2026-12-16",
  "indicators": {
   "private": "PA.NUS.PRVT.PP — PPP conversion factor, private consumption (LCU per international $)",
   "gdp": "PA.NUS.PPP — PPP conversion factor, GDP (LCU per international $)",
@@ -331,7 +331,7 @@
    "ppp": 0.76903,
    "basis": "private",
    "year": 2025,
-   "fx": 1.735929
+   "fx": 1.735817
   },
   {
    "iso3": "BWA",
@@ -497,7 +497,7 @@
    "income": "Low income",
    "currency": "XAF",
    "currency_name": "CFA Franc BEAC",
-   "ppp": 259.014655,
+   "ppp": 259.021524,
    "basis": "private",
    "year": 2025,
    "fx": 581.928481
@@ -770,10 +770,10 @@
    "income": "Upper middle income",
    "currency": "XAF",
    "currency_name": "CFA Franc BEAC",
-   "ppp": 275.679106,
+   "ppp": 264.666889,
    "basis": "private",
-   "year": 2024,
-   "fx": 606.345298
+   "year": 2025,
+   "fx": 581.928481
   },
   {
    "iso3": "ERI",
@@ -1420,10 +1420,10 @@
    "income": "Upper middle income",
    "currency": "LYD",
    "currency_name": "Libyan Dinar",
-   "ppp": 1.792485,
+   "ppp": 1.807561,
    "basis": "private",
-   "year": 2025,
-   "fx": 5.302567
+   "year": 2024,
+   "fx": 4.832208
   },
   {
    "iso3": "LTU",
@@ -1719,10 +1719,10 @@
    "income": "Lower middle income",
    "currency": "NPR",
    "currency_name": "Nepalese Rupee",
-   "ppp": 35.270323,
+   "ppp": 33.833214,
    "basis": "private",
-   "year": 2025,
-   "fx": 139.115438
+   "year": 2021,
+   "fx": 118.134082
   },
   {
    "iso3": "NLD",
@@ -2213,7 +2213,7 @@
    "income": "Low income",
    "currency": "SOS",
    "currency_name": "Somali Shilling",
-   "ppp": 10392.248968,
+   "ppp": 0.399103,
    "basis": "private",
    "year": 2021,
    "fx": null
@@ -2369,7 +2369,7 @@
    "income": "Low income",
    "currency": "SYP",
    "currency_name": "Syrian Pound",
-   "ppp": 506.863739,
+   "ppp": 5.068637,
    "basis": "private",
    "year": 2021,
    "fx": 1256.0
@@ -2632,7 +2632,7 @@
    "ppp": 122.238167,
    "basis": "private",
    "year": 2025,
-   "fx": 120.324286
+   "fx": 120.325
   },
   {
    "iso3": "VNM",
